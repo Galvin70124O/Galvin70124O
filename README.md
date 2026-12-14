@@ -17,7 +17,7 @@ I'm a second-year Computer Science Engineering student at Meenakshi Sundararajan
 
 | Project | What it does | Tech | Links |
 |---|---|---|---|
-| **FairSplit** | Shared expenses for rooms, trips and teams: flexible splits, fewest settle-up payments, UPI links, recurring bills, budgets | React · TypeScript · Express · PostgreSQL | [Live demo](https://fairsplit-hw7i.onrender.com) |
+| **FairSplit** | Shared expenses for rooms, trips and teams: flexible splits, fewest settle-up payments, UPI links, recurring bills, budgets | React · TypeScript · Express · PostgreSQL | [Live demo](https://fairsplit-hw7i.onrender.com) · [Code](https://github.com/Galvin70124O/fairsplit) |
 | **Weather Data Analyzer** | Current weather and forecast for any city, recent days compared with the 1991–2020 climate normal, up to 3 cities side by side | FastAPI · PostgreSQL · React · TypeScript | [Live demo](https://weather-data-analyzer-cz61.onrender.com) · [Code](https://github.com/Galvin70124O/weather-data-analyzer) |
 | **CareerPilot AI** | Reads a resume, predicts the 3 best-fit careers, gives an ATS-style score and a skill-gap roadmap with free courses | Flask · scikit-learn · pandas | [Live demo](https://careerpilotai-1.onrender.com) · [Code](https://github.com/Galvin70124O/CareerPilotAI) |
 | **FinSight AI** | Personal-finance dashboard: import transactions as CSV, see income vs expense in ₹, a spending forecast with a range and unusual transactions | Flask · pandas · scikit-learn · Plotly | [Live demo](https://finsight-ai-web-a409.onrender.com) · [Code](https://github.com/Galvin70124O/FinSight-AI) |
