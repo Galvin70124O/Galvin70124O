@@ -6,12 +6,11 @@ I'm a second-year Computer Science Engineering student at Meenakshi Sundararajan
 
 **Open to software engineering and JavaScript / full-stack internships.**
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=Galvin70124O&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=Galvin70124O&theme=github-dark" alt="Galvin G Godsberry GitHub profile" />
-  </picture>
-</p>
+## How I build
+
+- **Tested and automated.** The weather app has 160+ backend tests against a real PostgreSQL database, GitHub Actions CI and a Docker build. FairSplit runs API integration tests in CI.
+- **Careful with money and sessions.** FairSplit stores amounts as integer paise so every split adds up exactly, and uses httpOnly cookie sessions with CSRF checks.
+- **Real deployments.** Most projects are live on Render, Vercel or Streamlit Cloud, with Neon PostgreSQL, database migrations and cached outside API calls.
 
 ## Projects
 
