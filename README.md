@@ -1,72 +1,67 @@
-# Hi, I'm Galvin G Godsberry
-
-### CSE Student @ MSEC · Python · Java · SQL · Web Apps Built with AI Tools
-
-I'm a second-year Computer Science Engineering student at Meenakshi Sundararajan Engineering College, Chennai. I build web apps with AI coding tools. I decide what each app should do, test it, fix what breaks and deploy it, and I'm going back through each project to learn how its parts work. Most of the projects below are live apps you can try in the browser.
-
-**Portfolio: [galvin70124o.github.io](https://galvin70124o.github.io)**, where you can play a small version of five of these apps on the page.
-
-**Open to software development internships.**
-
-## Projects
-
-| Project | What it does | Tech | Links |
-|---|---|---|---|
-| **FairSplit** | Shared expenses for rooms, trips and teams: flexible splits, fewest settle-up payments, UPI links, recurring bills, budgets | React · TypeScript · Express · PostgreSQL | [Live demo](https://fairsplit-hw7i.onrender.com) · [Code](https://github.com/Galvin70124O/fairsplit) |
-| **Weather Data Analyzer** | Current weather and forecast for any city, recent days compared with the 1991–2020 climate normal, up to 3 cities side by side | FastAPI · PostgreSQL · React · TypeScript | [Live demo](https://weather-data-analyzer-cz61.onrender.com) · [Code](https://github.com/Galvin70124O/weather-data-analyzer) |
-| **CareerPilot AI** | Reads a resume, predicts the 3 best-fit careers, gives an ATS-style score and a skill-gap roadmap with free courses | Flask · scikit-learn · pandas | [Live demo](https://careerpilotai-1.onrender.com) · [Code](https://github.com/Galvin70124O/CareerPilotAI) |
-| **FinSight AI** | Personal-finance dashboard: import transactions as CSV, see income vs expense in ₹, a spending forecast with a range and unusual transactions | Flask · pandas · scikit-learn · Plotly | [Live demo](https://finsight-ai-web-a409.onrender.com) · [Code](https://github.com/Galvin70124O/FinSight-AI) |
-| **FORAGE** *(team)* | Household food-waste app and data-science project: pantry logging, expiry alerts, shopping list, forecasts and waste analysis | Streamlit · pandas · scikit-learn · Postgres | [Live demo](https://forage-pantry.streamlit.app/) · [Code](https://github.com/Galvin70124O/FORAGE) |
-| **CarbonTrack** | Logs transport, energy, food and waste, converts them to kg CO₂e, tracks a monthly goal against India's average | Flask · Chart.js · SQLite / Postgres | [Live demo](https://carbonfootprinttracker-m5me.onrender.com) · [Code](https://github.com/Galvin70124O/CarbonFootPrintTracker) |
-| **Smart Irrigation Controller** | Interactive simulator of a 3-zone irrigation controller built from Boolean logic (IRRIGATE = D·R'·W), for a Digital Logic Design course | HTML · CSS · JavaScript | [Live demo](https://smart-irrigation-dld.vercel.app) · [Code](https://github.com/Galvin70124O/smart-irrigation-dld) |
-| **Sign-language glove** *(team, hardware)* | Sensor glove that translates hand gestures into text | Arduino · sensors | n/a |
-
-## Tech Stack
-
-**Languages I write and study**
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-**Used in my projects (built with AI assistance)**
-
-<p>
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img alt="pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-</p>
-
-## Now
-
-Strengthening Java, data structures and algorithms, and ML fundamentals, and learning how my projects work under the hood.
-Looking for a software engineering internship, starting now or in summer 2027.
-
-<p align="center">
+<a href="https://galvin70124o.github.io">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=Galvin70124O&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stats?username=Galvin70124O&theme=github-dark" alt="Galvin's GitHub statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="img/header-dark.webp" />
+    <img src="img/header-light.webp" alt="Galvin G Godsberry, with screenshots of five web apps: FairSplit, CareerPilot AI, FinSight AI, Weather Data Analyzer and FORAGE" width="100%" />
   </picture>
-</p>
+</a>
 
-## Connect
+I'm a 2nd-year CSE student at MSEC, Chennai, **looking for a software internship, now or in summer 2027**.
 
-<p align="center">
-  <a href="https://galvin70124o.github.io"><img src="https://img.shields.io/badge/Portfolio-161616?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/galvin-g-53778b3a1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:galvin.g.godsberry@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Galvin70124O"><img src="https://img.shields.io/badge/GitHub-Galvin70124O-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-</p>
+I pick a problem, build an app for it with AI coding tools, then test it, fix what breaks and put it online. I'm going back through each one to learn how its parts work.
+
+**[Play my apps](https://galvin70124o.github.io)** · [Resume](https://galvin70124o.github.io/assets/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/galvin-g-53778b3a1/) · [Email](mailto:galvin.g.godsberry@gmail.com)
+
+## Live apps
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fairsplit-hw7i.onrender.com"><img src="img/app-fairsplit.webp" alt="FairSplit home page" /></a>
+      <p>Shared expenses for hostel rooms and trips: flexible splits, the fewest settle-up payments, UPI links.</p>
+      <p><a href="https://fairsplit-hw7i.onrender.com"><b>Open</b></a> · <a href="https://github.com/Galvin70124O/fairsplit">Code</a> · React, TypeScript, Express, PostgreSQL</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://careerpilotai-1.onrender.com"><img src="img/app-careerpilot.webp" alt="CareerPilot AI career report" /></a>
+      <p>Reads a resume, suggests careers that fit, scores it ATS-style and shows what to learn next.</p>
+      <p><a href="https://careerpilotai-1.onrender.com"><b>Open</b></a> · <a href="https://github.com/Galvin70124O/CareerPilotAI">Code</a> · Flask, scikit-learn, pandas</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://finsight-ai-web-a409.onrender.com"><img src="img/app-finsight.webp" alt="FinSight AI overview" /></a>
+      <p>Turns a bank statement into spending by category, with next month's forecast as a range.</p>
+      <p><a href="https://finsight-ai-web-a409.onrender.com"><b>Open</b></a> · <a href="https://github.com/Galvin70124O/FinSight-AI">Code</a> · Flask, pandas, scikit-learn, Plotly</p>
+    </td>
+    <td valign="top">
+      <a href="https://weather-data-analyzer-cz61.onrender.com"><img src="img/app-weather.webp" alt="Weather Data Analyzer city page" /></a>
+      <p>Compares today's weather with a city's 1991 to 2020 climate normal, up to three cities at once.</p>
+      <p><a href="https://weather-data-analyzer-cz61.onrender.com"><b>Open</b></a> · <a href="https://github.com/Galvin70124O/weather-data-analyzer">Code</a> · FastAPI, React, TypeScript, PostgreSQL</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://forage-pantry.streamlit.app/"><img src="img/app-forage.webp" alt="FORAGE overview dashboard" /></a>
+      <p>Team project. Tracks what a kitchen buys, uses and wastes, and says what to use first.</p>
+      <p><a href="https://forage-pantry.streamlit.app/"><b>Open</b></a> · <a href="https://github.com/Galvin70124O/FORAGE">Code</a> · Streamlit, scikit-learn, PostgreSQL</p>
+    </td>
+    <td valign="top">
+      <a href="https://galvin70124o.github.io"><img src="img/app-all.webp" alt="Play all five on one page: galvin70124o.github.io" /></a>
+      <p>My portfolio has a small working version of each app, so there's nothing to sign up for.</p>
+      <p><a href="https://galvin70124o.github.io"><b>Open</b></a> · <a href="https://github.com/Galvin70124O/Galvin70124O.github.io">Code</a> · HTML, CSS, JavaScript</p>
+    </td>
+  </tr>
+</table>
+
+The apps run on free hosting, so the first load can take about a minute.
+
+## Also built
+
+- **CarbonTrack**: logs transport, energy, food and waste as kg CO₂e. [Open](https://carbonfootprinttracker-m5me.onrender.com) · [Code](https://github.com/Galvin70124O/CarbonFootPrintTracker)
+- **Smart Irrigation Controller** (team): a 3-zone controller built from Boolean logic, for a Digital Logic Design course. [Open](https://smart-irrigation-dld.vercel.app) · [Code](https://github.com/Galvin70124O/smart-irrigation-dld)
+- **Sign-language glove** (team, hardware): a sensor glove that turns hand gestures into text.
+
+## Experience and study
+
+- **Web Development Intern**, Empower Software Hub, June to July 2026
+- **Internship-cum-Training**, eDiY Labs / PCI, June 2026: AI at the Edge
+- **Studying now**: Python, Java, C, SQL, data structures and algorithms
