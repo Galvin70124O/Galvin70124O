@@ -4,6 +4,8 @@
 
 I'm a second-year Computer Science Engineering student at Meenakshi Sundararajan Engineering College, Chennai. I build web apps with AI coding tools. I decide what each app should do, test it, fix what breaks and deploy it, and I'm going back through each project to learn how its parts work. Most of the projects below are live apps you can try in the browser.
 
+**Portfolio: [galvin70124o.github.io](https://galvin70124o.github.io)**, where you can play a small version of five of these apps on the page.
+
 **Open to software development internships.**
 
 ## Projects
@@ -63,6 +65,7 @@ Looking for a software engineering internship, starting now or in summer 2027.
 ## Connect
 
 <p align="center">
+  <a href="https://galvin70124o.github.io"><img src="https://img.shields.io/badge/Portfolio-161616?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/galvin-g-53778b3a1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:galvin.g.godsberry@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Galvin70124O"><img src="https://img.shields.io/badge/GitHub-Galvin70124O-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
